@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-14 09:18",
-  "nextVoteDate": "",
+  "lastUpdate": "2026-12-15 04:50",
+  "nextVoteDate": "28.02.2027",
   "translations": {
     "fr": {
       "title": "Financement des campagnes",
@@ -30,5 +30,76 @@
       "rejection": "rigetto"
     }
   },
-  "votations": []
+  "votations": [
+    {
+      "id": 37,
+      "title": {
+        "fr": "Oui à l’interdiction d’importer du foie gras (initiative foie gras)",
+        "de": "Ja zum Importverbot für Stopfleber (Stopfleber-Initiative)",
+        "it": "Sì al divieto di importazione di foie gras (Iniziativa foie gras)"
+      },
+      "date": "28.02.2027",
+      "supporters_total": 0,
+      "opponents_total": 0,
+      "supporters_count": 0,
+      "opponents_count": 0,
+      "actors": []
+    },
+    {
+      "id": 38,
+      "title": {
+        "fr": "Pour un droit de la nationalité moderne (initiative pour la démocratie)",
+        "de": "Für ein modernes Bürgerrecht (Demokratie-Initiative)",
+        "it": "Per un diritto di cittadinanza moderno (Iniziativa per la democrazia)"
+      },
+      "date": "28.02.2027",
+      "supporters_total": 0,
+      "opponents_total": 0,
+      "supporters_count": 0,
+      "opponents_count": 0,
+      "actors": []
+    },
+    {
+      "id": 39,
+      "title": {
+        "fr": "Arrêté fédéral du 19 juin 2026 portant approbation de l’Accord de partenariat économique entre les États de l’AELE et la Malaisie",
+        "de": "Bundesbeschluss vom 19. Juni 2026 über die Genehmigung des Wirtschaftspartnerschaftsabkommens zwischen den EFTA-Staaten und Malaysia",
+        "it": "Decreto federale del 19 giugno 2026 che approva l’Accordo di partenariato economico tra gli Stati dell’AELS e la Malaysia"
+      },
+      "date": "28.02.2027",
+      "supporters_total": 0,
+      "opponents_total": 0,
+      "supporters_count": 0,
+      "opponents_count": 0,
+      "actors": []
+    },
+    {
+      "id": 40,
+      "title": {
+        "fr": "Modification du 19 juin 2026 de la loi sur l’énergie nucléaire (LENu)",
+        "de": "Änderung vom 19. Juni 2026 des Kernenergiegesetzes (KEG)",
+        "it": "Modifica del 19 giugno 2026 della legge federale sull’energia nucleare (LENu)"
+      },
+      "date": "28.02.2027",
+      "supporters_total": 0,
+      "opponents_total": 0,
+      "supporters_count": 0,
+      "opponents_count": 0,
+      "actors": []
+    },
+    {
+      "id": 41,
+      "title": {
+        "fr": "Modification du 19 juin 2026 de la loi fédérale permettant d’étendre le champ d’application de la convention collective de travail (Extension de salaires minimaux inférieurs aux salaires minimaux cantonaux)",
+        "de": "Änderung vom 19. Juni 2026 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen (Allgemeinverbindlicherklärung von Mindestlöhnen, die unter kantonalen Mindestlöhnen liegen)",
+        "it": "Modifica del 19 giugno 2026 della legge federale concernente il conferimento del carattere obbligatorio generale al contratto collettivo di lavoro (Conferimento del carattere obbligatorio generale ai salari minimi inferiori ai salari minimi cantonali)"
+      },
+      "date": "28.02.2027",
+      "supporters_total": 0,
+      "opponents_total": 0,
+      "supporters_count": 0,
+      "opponents_count": 0,
+      "actors": []
+    }
+  ]
 }
