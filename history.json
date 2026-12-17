@@ -1,5 +1,31 @@
 [
   {
+    "timestamp": "2026-12-17 18:13",
+    "changes": [
+      {
+        "votation_id": 40,
+        "title": {
+          "fr": "Modification du 19 juin 2026 de la loi sur l’énergie nucléaire (LENu)",
+          "de": "Änderung vom 19. Juni 2026 des Kernenergiegesetzes (KEG)",
+          "it": "Modifica del 19 giugno 2026 della legge federale sull’energia nucleare (LENu)"
+        },
+        "date": "28.02.2027",
+        "supporters_before": 0,
+        "supporters_after": 120000.0,
+        "opponents_before": 0,
+        "opponents_after": 0,
+        "new_entry": false,
+        "changed_actors": [
+          {
+            "name": "Union suisse des arts et métiers, Berne",
+            "position": "supporter",
+            "amount": 120000.0
+          }
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-11-10 16:19",
     "changes": [
       {
